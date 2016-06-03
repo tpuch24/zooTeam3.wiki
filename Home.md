@@ -8,3 +8,9 @@ Scrum master cycle:
    * J2: Jean-Michel
    * J3: Thierry
    * J4: Laurent
+
+Git-Hub Structure's:
+
+Gh-Projet:
+    /Android (Structure Graddle)
+    /Backend (Structure MAVEN)
