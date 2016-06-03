@@ -1,4 +1,4 @@
-<h1><font color="red">Welcome to the zooTeam3 wiki!</h1><p>
+<h1>Welcome to the zooTeam3 wiki!</h1><p>
 
 <h2>Servers location</h2>
 Jenkins Server 172.16.110.136:8080<p>
