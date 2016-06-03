@@ -1,15 +1,16 @@
-<h1>Welcome to the zooTeam3 wiki!<h1><p>
+<h1>Welcome to the zooTeam3 wiki!</h1><p>
 
+<h2>Servers location</h2>
 Jenkins Server 172.16.110.136:8080<p>
 SonarQube 172.16.110.136:9000
 
-Scrum master cycle:
+<h2>Scrum master cycle</h2>
    * J1: Xavier
    * J2: Jean-Michel
    * J3: Thierry
    * J4: Laurent
 
-Git-Hub Structure's:
+<h2>Git-Hub Structure's</h2>
 
 Gh-Projet:
     /Android (Structure Graddle)
