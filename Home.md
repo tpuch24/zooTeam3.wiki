@@ -15,3 +15,9 @@ SonarQube 172.16.110.136:9000
 Gh-Projet:
     /Android (Structure Graddle)
     /Backend (Structure MAVEN)
+
+Fonctionnals Parts:
+    * Xavier : enclos
+    * Laurent : Tickets
+    * Thierry : Animals
+    * Jean-Michel : Foods
